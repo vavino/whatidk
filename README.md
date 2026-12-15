@@ -2,7 +2,7 @@
 Result Skip Results Iframe
 EDIT ON
 <p>The Mediterranean Sea has crystal clear 
-<span style="color:blue">rainbow</span> water.</p>
+<span style="color:blue"</span> water.</p>
 
 <p> <span style="color:yellow"> This sentence is pure fire!! </span> </p>
 
