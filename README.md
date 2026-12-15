@@ -1,9 +1,9 @@
-My CSS is Awesome!
 
-    
+Result Skip Results Iframe
+EDIT ON
+<p>The Mediterranean Sea has crystal clear 
+<span style="color:blue">rainbow</span> water.</p>
 
+<p> <span style="color:yellow"> This sentence is pure fire!! </span> </p>
 
-    <p>With this code, I can build a very good-looking site!</p>
-
-  <a href="PageTwo">Page Two</a>
-  
+<p> <span style="color:green"> This is ripe with possibility </span> </p>
